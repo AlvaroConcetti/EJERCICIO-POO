@@ -1,0 +1,14 @@
+C:\Users\alvar\OneDrive\Escritorio\Universidad\segundo cuatrimestre\blueJ\actividadUtn\ejercicioDesafioFinal\bin\Debug\ejercicioDesafioFinal.exe.config
+C:\Users\alvar\OneDrive\Escritorio\Universidad\segundo cuatrimestre\blueJ\actividadUtn\ejercicioDesafioFinal\bin\Debug\ejercicioDesafioFinal.exe
+C:\Users\alvar\OneDrive\Escritorio\Universidad\segundo cuatrimestre\blueJ\actividadUtn\ejercicioDesafioFinal\bin\Debug\ejercicioDesafioFinal.pdb
+C:\Users\alvar\OneDrive\Escritorio\Universidad\segundo cuatrimestre\blueJ\actividadUtn\ejercicioDesafioFinal\obj\Debug\ejercicioDesafioFinal.csproj.AssemblyReference.cache
+C:\Users\alvar\OneDrive\Escritorio\Universidad\segundo cuatrimestre\blueJ\actividadUtn\ejercicioDesafioFinal\obj\Debug\ejercicioDesafioFinal.csproj.CoreCompileInputs.cache
+C:\Users\alvar\OneDrive\Escritorio\Universidad\segundo cuatrimestre\blueJ\actividadUtn\ejercicioDesafioFinal\obj\Debug\ejercicioDesafioFinal.exe
+C:\Users\alvar\OneDrive\Escritorio\Universidad\segundo cuatrimestre\blueJ\actividadUtn\ejercicioDesafioFinal\obj\Debug\ejercicioDesafioFinal.pdb
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\ejerciciosRandoms\ejercicioDesafioFinal\bin\Debug\ejercicioDesafioFinal.exe.config
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\ejerciciosRandoms\ejercicioDesafioFinal\bin\Debug\ejercicioDesafioFinal.exe
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\ejerciciosRandoms\ejercicioDesafioFinal\bin\Debug\ejercicioDesafioFinal.pdb
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\ejerciciosRandoms\ejercicioDesafioFinal\obj\Debug\ejercicioDesafioFinal.csproj.AssemblyReference.cache
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\ejerciciosRandoms\ejercicioDesafioFinal\obj\Debug\ejercicioDesafioFinal.csproj.CoreCompileInputs.cache
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\ejerciciosRandoms\ejercicioDesafioFinal\obj\Debug\ejercicioDesafioFinal.exe
+C:\Users\alvar\OneDrive\Escritorio\C# NIVEL 2\ejerciciosRandoms\ejercicioDesafioFinal\obj\Debug\ejercicioDesafioFinal.pdb
